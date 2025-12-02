@@ -59,7 +59,7 @@ A collection of **10 battle-tested prompt templates** designed specifically for 
 
 The prompts follow a natural research workflow. We recommend this progression:
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────┐
 │                        RESEARCH WORKFLOW                         │
 ├─────────────────────────────────────────────────────────────────┤
@@ -107,9 +107,9 @@ See [CITATION.cff](CITATION.cff) for GitHub-native citation.
 
 ## Magyar / Hungarian
 
-Ez a gyujtemeny **10 validalt prompt sablont** tartalmaz akademiai kutatashoz. Minden prompt tartalmaz magyar nyelvu osszefoglalot es hasznalati utmutatot.
+Ez a gyűjtemény **10 validált prompt sablont** tartalmaz akadémiai kutatáshoz. Minden prompt tartalmaz magyar nyelvű összefoglalót és használati útmutatót.
 
-Lasd: [prompts/hu/](prompts/hu/) (hamarosan)
+Lásd: [prompts/hu/](prompts/hu/) (hamarosan)
 
 ---
 

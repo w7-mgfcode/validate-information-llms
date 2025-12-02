@@ -45,7 +45,7 @@ assignees: ''
 
 **Sample output (optional):**
 
-```
+```text
 [Paste relevant output here]
 ```
 

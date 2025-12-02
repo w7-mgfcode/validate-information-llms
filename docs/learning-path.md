@@ -142,7 +142,7 @@ The 10 prompts are organized into **4 learning modules**:
 ## Recommended Workflows
 
 ### For PhD Students (Full Cycle)
-```
+```text
 Week 1: Literature Review (1) + Research Gap (2)
 Week 2: Hypothesis (3) + Critical Evaluation (9)
 Week 3: Methodology (4)
@@ -153,7 +153,7 @@ Week 7-8: Implementation (10) + Refinement
 ```
 
 ### For Grant Writers (Fast Track)
-```
+```text
 Day 1: Literature Review (1) + Research Gap (2)
 Day 2: Hypothesis (3) + Methodology (4)
 Day 3: Research Proposal (8)
@@ -161,7 +161,7 @@ Day 4: Implementation (10)
 ```
 
 ### For Systematic Reviews
-```
+```text
 Phase 1: Literature Review (focus on methodology)
 Phase 9: Critical Evaluation (for quality assessment)
 Phase 6: Data Analysis (for synthesis methods)

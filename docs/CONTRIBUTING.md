@@ -75,10 +75,10 @@ ________________________________________________________________________________
 
 #### **5. Hungarian Summary & Best Usage**
 
-| Kategoria | Leiras |
+| Kategória | Leírás |
 | :--- | :--- |
 | **Mire a legjobb?** | [Best use case in Hungarian] |
-| **Valos pelda** | [Real example in Hungarian] |
+| **Valós példa** | [Real example in Hungarian] |
 ```
 
 ---
