@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Validate Information with LLMs: Research Prompt Engineering Toolkit"
+message: "If you use this toolkit in your research, please cite it as below."
+type: software
+authors:
+  - name: "w7-mgfcode"
+repository-code: "https://github.com/w7-mgfcode/validate-information-llms"
+url: "https://github.com/w7-mgfcode/validate-information-llms"
+abstract: >-
+  A bilingual (English/Hungarian) prompt engineering toolkit for academic
+  research using Large Language Models. Covers 10 critical phases of the
+  research lifecycle from literature review to practical implementation,
+  with PRO/CONTRA analysis for each prompt.
+license: MIT
+version: "1.0.0"
+date-released: "2025-12-01"
+keywords:
+  - prompt-engineering
+  - academic-research
+  - large-language-models
+  - research-methodology
+  - phd-resources
+  - literature-review
+  - hypothesis-generation
+  - bilingual
